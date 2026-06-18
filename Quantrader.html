@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Syphonix AI Trading Agent</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+      background: #0b0f17;
+      color: #e6edf3;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 80px 20px 60px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+
+    .hero p {
+      color: #9fb0c0;
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 16px;
+    }
+
+    .chips {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .chip {
+      border: 1px solid #243244;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      color: #cbd5e1;
+      background: rgba(255,255,255,0.02);
+    }
+
+    /* SECTIONS */
+    section {
+      margin-top: 80px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 20px;
+      border-left: 3px solid #3b82f6;
+      padding-left: 10px;
+    }
+
+    /* ARCHITECTURE GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid #1f2a3a;
+      border-radius: 12px;
+      padding: 16px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #3b82f6;
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 13px;
+      color: #9fb0c0;
+    }
+
+    /* STRATEGY LIST */
+    ul {
+      padding-left: 18px;
+      color: #cbd5e1;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    /* FOOTER NOTE */
+    .note {
+      margin-top: 40px;
+      font-size: 13px;
+      color: #6b7c93;
+      text-align: center;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>Build an AI Trading Agent with Syphonix</h1>
+    <p>
+      Simulate a $1M portfolio across FX, crypto, gold & silver.
+      Optimize for Sharpe ratio, controlled drawdowns, and robust risk-adjusted returns over a 1-week trading window.
+    </p>
+
+    <div class="chips">
+      <div class="chip">$1,000,000 Virtual Capital</div>
+      <div class="chip">1-Week Horizon</div>
+      <div class="chip">Multi-Asset Trading</div>
+      <div class="chip">Sharpe Ratio Optimization</div>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- OVERVIEW -->
+    <section>
+      <h2>Overview</h2>
+      <p>
+        This system demonstrates how to design an AI trading agent that behaves like a quant hedge fund strategy engine.
+        The goal is not prediction — but optimal allocation under uncertainty.
+      </p>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section>
+      <h2>System Architecture</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Parquet Data Loader</h3>
+          <p>Loads historical FX, crypto, gold, and silver market data.</p>
+        </div>
+
+        <div class="card">
+          <h3>Feature Engine</h3>
+          <p>Computes returns, volatility, momentum, and correlations.</p>
+        </div>
+
+        <div class="card">
+          <h3>Syphonix AI Agent</h3>
+          <p>Core decision engine for dynamic portfolio allocation.</p>
+        </div>
+
+        <div class="card">
+          <h3>Risk Manager</h3>
+          <p>Controls drawdown, volatility targeting, and exposure limits.</p>
+        </div>
+
+        <div class="card">
+          <h3>Portfolio Allocator</h3>
+          <p>Distributes capital across asset classes dynamically.</p>
+        </div>
+
+        <div class="card">
+          <h3>Backtest Simulator</h3>
+          <p>Simulates 1-week performance and calculates Sharpe ratio.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STRATEGY -->
+    <section>
+      <h2>Trading Strategy</h2>
+
+      <h3 style="color:#9fb0c0;">Risk Management</h3>
+      <ul>
+        <li>Maximum drawdown constraint (5–10%)</li>
+        <li>Volatility targeting for stable risk exposure</li>
+        <li>Correlation-based exposure reduction</li>
+      </ul>
+
+      <h3 style="color:#9fb0c0; margin-top:20px;">Position Sizing</h3>
+      <ul>
+        <li>Risk parity across asset classes</li>
+        <li>Dynamic scaling based on volatility regime</li>
+        <li>Capital protection during stress periods</li>
+      </ul>
+
+      <h3 style="color:#9fb0c0; margin-top:20px;">Sharpe Optimization</h3>
+      <ul>
+        <li>Reward risk-adjusted returns, not raw PnL</li>
+        <li>Penalize volatility spikes</li>
+        <li>Stabilize equity curve trajectory</li>
+      </ul>
+    </section>
+
+    <div class="note">
+      Built as a simplified educational simulation — not financial advice.
+    </div>
+
+  </div>
+
+</body>
+</html>
